@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="de"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kontakt — Unverbindliches Erstgespräch | Evergold AI Academy</title>
+<link rel="stylesheet" href="style.css">
+<meta name="description" content="Vereinbaren Sie ein unverbindliches Erstgespräch mit der Evergold AI Academy. Wir klären Ihre Ausgangssituation und erstellen danach ein passendes Angebot.">
+<link rel="canonical" href="https://evergoldai.com/kontakt.html">
+<link rel="icon" type="image/png" href="https://evergoldai.com/img/logo-256.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Evergold AI Academy">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Kontakt — Evergold AI Academy">
+<meta property="og:description" content="Unverbindliches Erstgespräch vereinbaren: Wir klären Ihre Ausgangssituation und erstellen ein passendes Angebot.">
+<meta property="og:url" content="https://evergoldai.com/kontakt.html">
+</head><body>
+<header id="hdr"><div class="wrap nav">
+  <a class="nav-brand show" id="navBrand" href="index.html"><img src="https://evergoldai.com/img/logo-256.png" alt="Evergold AI"><span class="nm">Evergold<i>AI</i></span></a>
+  <button class="mburger" aria-expanded="false" aria-controls="menu" onclick="egMenu(this)">☰ Menü</button>
+  <nav class="menu" id="menu" aria-label="Hauptnavigation"><a href="index.html">Start</a><a href="schulungen.html">Schulungen</a><a href="akademie.html">Akademie</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html" class="active" aria-current="page">Kontakt</a></nav>
+  <a class="btn btn-gold" href="#form">Anfrage senden</a>
+</div></header>
+<main>
+
+<section class="page-hero"><div class="wrap">
+  <div class="k center">Kontakt</div>
+  <h1>Vereinbaren Sie ein <em>unverbindliches Erstgespräch.</em></h1>
+  <p>Im Erstgespräch klären wir Ihre Ausgangssituation: Wer soll geschult werden, welche Vorerfahrungen gibt es, und was soll sich im Alltag verbessern? Danach erhalten Sie ein passendes Angebot — oder eine ehrliche Empfehlung, wenn wir nicht passen.</p>
+</div></section>
+
+<section><div class="wrap contactgrid">
+  <div class="cinfo reveal">
+    <h2 style="font-size:30px">Direkt erreichbar</h2>
+    <div class="row2"><span class="key">E-Mail</span><a href="mailto:info@evergoldai.com">info@evergoldai.com</a></div>
+    <div class="row2"><span class="key">Standort</span><span>Evergold AI · Langen · Hessen</span></div>
+    <div class="row2"><span class="key">Schulungsort</span><span>Bei Ihnen im Unternehmen</span></div>
+    <p style="color:var(--sage);margin-top:18px;font-size:15px">Diese Angaben helfen uns im Gespräch: Ihr Unternehmen und Ihre Rolle, welches Team geschult werden soll, die grobe Teamgröße und Vorerfahrungen mit KI. Keine dieser Angaben ist Pflicht — sie machen das Erstgespräch nur konkreter.</p>
+  </div>
+  <div class="reveal d1" id="form">
+    <h2 style="font-size:30px">Schreiben Sie uns</h2>
+    <p style="color:var(--sage);font-size:14px;margin:10px 0 16px">Transparenz vorab: Dieses Formular sendet nichts automatisch. Der Knopf unten öffnet Ihr E-Mail-Programm mit einer vorbereiteten Nachricht an info@evergoldai.com — gesendet wird die Anfrage erst, wenn Sie sie dort selbst absenden.</p>
+    <form class="form" onsubmit="return egContact(event,this)">
+      <div class="row">
+        <div class="field"><label>Name</label><input name="name" type="text" placeholder="Vor- &amp; Nachname" required></div>
+        <div class="field"><label>Unternehmen</label><input name="firma" type="text" placeholder="Firma GmbH" required></div>
+      </div>
+      <div class="row">
+        <div class="field"><label>E-Mail</label><input name="email" type="email" placeholder="name@firma.de" required></div>
+        <div class="field"><label>Teamgröße</label><select name="team"><option>bis 12 Personen</option><option>13–50 Personen</option><option>51–250 Personen</option><option>über 250 Personen</option></select></div>
+      </div>
+      <div class="field"><label>Worum geht es?</label><textarea name="msg" placeholder="Zum Beispiel: Wir möchten unser Verwaltungsteam im Umgang mit KI schulen …"></textarea></div>
+      <label class="consent"><input type="checkbox" required> <span>Ich habe die Datenschutzerklärung gelesen und stimme der Verarbeitung meiner Angaben zur Bearbeitung der Anfrage zu.</span></label>
+      <div><button type="submit" class="btn btn-gold">Anfrage per E-Mail senden</button></div>
+    </form>
+    <div id="thx" style="display:none"><div class="quote"><p>Ihre Nachricht wurde vorbereitet.</p><div class="who">Ihr E-Mail-Programm hat sich mit der vorausgefüllten Anfrage geöffnet. Bitte prüfen Sie die Nachricht dort und senden Sie sie ab — erst dann erreicht sie uns. Falls sich kein Fenster geöffnet hat, schreiben Sie uns direkt an info@evergoldai.com.</div></div></div>
+  </div>
+</div></section>
+
+<section style="padding-top:46px"><div class="wrap">
+  <div class="fig reveal"><img loading="lazy" decoding="async" src="https://evergoldai.com/img/gespraech.webp" alt="Symbolbild: Zwei Personen im Gespräch am Tisch"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="k reveal">Gut zu wissen</div><h2 class="reveal">Was Sie vom Erstgespräch erwarten können.</h2>
+  <div style="margin-top:24px">
+    <div class="qa reveal"><h4>Ist das Erstgespräch wirklich unverbindlich?</h4><p>Ja. Das Gespräch dient dazu, Ihre Situation zu verstehen und zu prüfen, ob unsere Schulung zu Ihrem Team passt. Sie gehen damit keinerlei Verpflichtung ein.</p></div>
+    <div class="qa reveal"><h4>Was passiert nach dem Gespräch?</h4><p>Wenn es passt, erhalten Sie ein individuelles und transparentes Angebot. Wenn es nicht passt, sagen wir Ihnen das ehrlich — gegebenenfalls mit einer Empfehlung, was stattdessen sinnvoll wäre.</p></div>
+    <div class="qa reveal"><h4>Was kostet die Schulung?</h4><p>Nach dem Erstgespräch erhalten Sie ein individuelles und transparentes Angebot — abgestimmt auf Ihr Team und Ihre Ziele.</p></div>
+  </div>
+</div></section>
+
+</main>
+<footer><div class="wrap foot">
+  <div><div class="fb"><img src="https://evergoldai.com/img/logo-256.png" alt=""><span class="nm">Evergold<i>AI</i></span></div><p style="color:var(--sage);max-width:300px">Die Unternehmensakademie für KI-Kompetenz.</p></div>
+  <div><h5>Navigation</h5><a href="index.html">Start</a><a href="schulungen.html">Schulungen</a><a href="akademie.html">Akademie</a><a href="ueber-uns.html">Über uns</a><a href="kontakt.html">Kontakt</a></div>
+  <div><h5>Kontakt</h5><a href="mailto:info@evergoldai.com">info@evergoldai.com</a><span style="color:var(--sage)">Langen · Hessen</span><h5 style="margin-top:14px">Rechtliches</h5><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">Teilnahmebedingungen</a></div>
+  <div class="copy"><span>© 2026 Evergold AI · Ammar Miskine</span><span>info@evergoldai.com</span></div>
+</div></footer>
+<script src="script.js"></script>
+</body></html>
